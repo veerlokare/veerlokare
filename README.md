@@ -11,7 +11,7 @@
 
 Student developer with a creative mind.
 
-> *The winner takes it all. I ship, iterate, and outwork the doubt.*
+> *The winner takes it all.*
 
 <img src="./hd-stack.svg" width="620" alt="hd-stack"/>
 

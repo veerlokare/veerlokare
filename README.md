@@ -11,11 +11,11 @@
 
 Student developer with a creative mind.
 
-> *The winner takes it all.*
+> *The winner takes it all. I ship, iterate, and outwork the doubt.*
 
 <img src="./hd-stack.svg" width="620" alt="hd-stack"/>
 
-<samp>python &nbsp; javascript &nbsp; java &nbsp;·&nbsp; exploring &nbsp; rust &nbsp; c</samp>
+<samp>python &nbsp; javascript &nbsp;·&nbsp; exploring &nbsp; rust &nbsp; c</samp>
 
 <img src="./hd-skills.svg" width="620" alt="hd-skills"/>
 

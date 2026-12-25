@@ -157,8 +157,7 @@ def readme():
 
 {c["about"]}
 
-> ### 🏆 The winner takes it all.
-> **{c["thought"]}**
+> *{c["thought"]}*
 
 {img("hd-stack")}
 
@@ -167,6 +166,10 @@ def readme():
 {img("hd-skills")}
 
 <samp>{" &nbsp; ".join(c["skills"])}</samp>
+
+{img("hd-projects")}
+
+<samp>{c["projects"]}</samp>
 
 {img("hd-stats")}
 
@@ -184,7 +187,7 @@ def readme():
 if __name__ == "__main__":
     u = fetch()
     u["contributionCalendar_weeks"] = u["contributionsCollection"]["contributionCalendar"]["weeks"]
-    [heading(n) for n in ("about", "stack", "skills", "stats")]; cards(u); readme()
+    [heading(n) for n in ("about", "stack", "skills", "projects", "stats")]; cards(u); readme()
     print("built")
     # local preview: open preview.html (README is simple enough for a regex md->html)
     import re

@@ -11,8 +11,7 @@
 
 Student developer with a creative mind.
 
-> ### 🏆 The winner takes it all.
-> **I ship, iterate, and outwork the doubt.**
+> *The winner takes it all. I ship, iterate, and outwork the doubt.*
 
 <img src="./hd-stack.svg" width="620" alt="hd-stack"/>
 
@@ -21,6 +20,10 @@ Student developer with a creative mind.
 <img src="./hd-skills.svg" width="620" alt="hd-skills"/>
 
 <samp>python &nbsp; reversing &nbsp; automation &nbsp; proxies &nbsp; scraping &nbsp; apis &nbsp; ai-coding</samp>
+
+<img src="./hd-projects.svg" width="620" alt="hd-projects"/>
+
+<samp>nothing started yet.</samp>
 
 <img src="./hd-stats.svg" width="620" alt="hd-stats"/>
 

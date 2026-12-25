@@ -1,0 +1,42 @@
+{
+  "username": "veerlokare",
+  "name": "Veer Lokare",
+  "links": [
+    [
+      "website",
+      "https://bitreaperfx.netlify.app/"
+    ],
+    [
+      "github",
+      "https://github.com/veerlokare"
+    ]
+  ],
+  "about": "Developer based in Pune. I build things and ship them at hackathons. Edit this line in config.json.",
+  "stack": [
+    "python",
+    "javascript",
+    "java"
+  ],
+  "exploring": [
+    "rust",
+    "c"
+  ],
+  "skills": [
+    "python",
+    "reversing",
+    "automation",
+    "proxies",
+    "scraping",
+    "apis",
+    "ai-coding"
+  ],
+  "projects": [
+    {
+      "name": "ReturnIT",
+      "url": "https://github.com/veerlokare/ReturnIT",
+      "tech": "Hackathon",
+      "desc": "NYPO Hackathon submission."
+    }
+  ],
+  "thought": "The winner takes it all: I ship, iterate, and outwork the doubt."
+}

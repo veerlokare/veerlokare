@@ -145,7 +145,6 @@ def readme():
     c = cfg
     links = " &nbsp;·&nbsp;\n".join(f"[{a}]({b})" for a, b in c["links"])
     img = lambda n, w=620, alt="": f'<img src="./{n}.svg" width="{w}" alt="{alt or n}"/>'
-    proj = "\n\n".join(f"**[{p['name']}]({p['url']})** &nbsp;·&nbsp; <samp>{p['tech']}</samp><br>\n{p['desc']}" for p in c["projects"])
     open(f"{D}/README.md", "w", encoding="utf8").write(f"""<div align="center">
 
 {img("stats", alt="Contributions in the last year")}
@@ -158,20 +157,16 @@ def readme():
 
 {c["about"]}
 
-> *{c["thought"]}*
+> ### 🏆 The winner takes it all.
+> **{c["thought"]}**
 
 {img("hd-stack")}
 
-<samp>{" &nbsp; ".join(c["stack"])}</samp><br>
-<samp>exploring &nbsp;·&nbsp; {" &nbsp; ".join(c["exploring"])}</samp>
+<samp>{" &nbsp; ".join(c["stack"])} &nbsp;·&nbsp; exploring &nbsp; {" &nbsp; ".join(c["exploring"])}</samp>
 
 {img("hd-skills")}
 
 <samp>{" &nbsp; ".join(c["skills"])}</samp>
-
-{img("hd-projects")}
-
-{proj}
 
 {img("hd-stats")}
 
@@ -189,7 +184,7 @@ def readme():
 if __name__ == "__main__":
     u = fetch()
     u["contributionCalendar_weeks"] = u["contributionsCollection"]["contributionCalendar"]["weeks"]
-    [heading(n) for n in ("about", "stack", "skills", "projects", "stats")]; cards(u); readme()
+    [heading(n) for n in ("about", "stack", "skills", "stats")]; cards(u); readme()
     print("built")
     # local preview: open preview.html (README is simple enough for a regex md->html)
     import re

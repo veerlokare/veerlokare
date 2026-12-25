@@ -15,11 +15,11 @@ Student developer with a creative mind.
 
 <img src="./hd-stack.svg" width="620" alt="hd-stack"/>
 
-<samp>python &nbsp; javascript &nbsp;·&nbsp; exploring &nbsp; rust &nbsp; c</samp>
+<samp>python &nbsp; javascript &nbsp;·&nbsp; exploring &nbsp; c &nbsp; rust &nbsp; typescript &nbsp; sql &nbsp; react &nbsp; system-design</samp>
 
 <img src="./hd-skills.svg" width="620" alt="hd-skills"/>
 
-<samp>python &nbsp; reversing &nbsp; automation &nbsp; proxies &nbsp; scraping &nbsp; apis &nbsp; ai-coding</samp>
+<samp>dsa &nbsp; algorithms &nbsp; problem-solving &nbsp; apis &nbsp; git &nbsp; ai-coding</samp>
 
 <img src="./hd-projects.svg" width="620" alt="hd-projects"/>
 

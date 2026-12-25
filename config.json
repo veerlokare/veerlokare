@@ -17,16 +17,19 @@
     "javascript"
   ],
   "exploring": [
+    "c",
     "rust",
-    "c"
+    "typescript",
+    "sql",
+    "react",
+    "system-design"
   ],
   "skills": [
-    "python",
-    "reversing",
-    "automation",
-    "proxies",
-    "scraping",
+    "dsa",
+    "algorithms",
+    "problem-solving",
     "apis",
+    "git",
     "ai-coding"
   ],
   "thought": "The winner takes it all. I ship, iterate, and outwork the doubt.",
